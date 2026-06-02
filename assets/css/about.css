@@ -1,0 +1,79 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+:root{
+    --primary-color: rgb(4, 128, 0);
+}
+
+.bgphoto {
+    margin: 0;
+    height: 80vh;
+    background-size: cover;
+    background-position: center;
+    animation: changeBg 10s infinite;
+}
+@keyframes changeBg {
+    0% {
+        background-image: url(../photos/IMG_0600.jpg);
+    }
+    50% {
+        background-image: url(../photos/IMG_0523.jpg);
+    }
+    100% {
+        background-image: url(../photos/IMG_0528.jpg);
+    }
+}
+
+.bgphoto p{
+    color: var(--primary-color);
+    padding: 15% 7%;
+    font-size: 60px;
+    font-weight: 600;
+}
+.carousel-container{
+    margin: 70px 0px;
+    align-items: center;
+
+}
+.carousel-wrapper{
+    width: 80vw;
+    height: 100vh;
+    position: relative;
+    align-items: center;
+    overflow: hidden;
+    margin: auto;
+    border-radius: 30px;
+}
+.carousel-wrapper img{
+    width: 100%;
+    max-width: fit-content;
+    height: auto; 
+    object-fit: cover;
+}
+.slider{
+    margin: auto;
+    padding-left: 30px;
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+.slider::-webkit-scrollbar {
+    display: none;
+}
+.group{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 2em;
+}
+.quote{
+    height: 300px;
+    width: 450px;
+    background-color: white;
+    border-radius: 15px;
+    align-items: center;
+    padding: 60px 30px;
+}
